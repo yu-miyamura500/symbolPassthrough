@@ -1,0 +1,41 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: symbolPassthrough 1.1\n"
+"POT-Creation-Date: 2026-12-20 13:10+0900\n"
+"PO-Revision-Date: 2026-12-20 13:10+0900\n"
+"Last-Translator: yu-miyamura500\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Symbol Passthrough"
+msgstr "句読点・記号パススルー"
+
+msgid "&Mode:"
+msgstr "動作モード(&M):"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "Send raw punctuation/symbols without dictionary replacement (recommended)"
+msgstr "句読点/記号読み辞書の置換を行わずそのまま送る（推奨）"
+
+msgid "Send actual punctuation/symbols while keeping NVDA symbol level"
+msgstr "句読点/記号レベルに従いつつ音声エンジンに記号を送る"
+
+msgid "Only apply when using &SAPI 5 synthesizer"
+msgstr "SAPI 5 音声エンジン使用時のみ適用する(&S)"
+
+msgid "Cycle symbol passthrough mode"
+msgstr "句読点・記号パススルーの動作モード切り替え"
+
+msgid "Symbol passthrough off"
+msgstr "句読点・記号パススルー オフ"
+
+msgid "Symbol passthrough: send raw symbols"
+msgstr "句読点・記号パススルー そのまま送る"
+
+msgid "Symbol passthrough: keep symbol level and send symbols"
+msgstr "句読点・記号パススルー 記号レベル維持で送る"
